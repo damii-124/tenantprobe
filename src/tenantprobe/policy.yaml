@@ -1,0 +1,17 @@
+# Intended access policy (the oracle). Written independently of the API code.
+# For every resource/action: which roles may act, and whether the resource must
+# belong to the caller's tenant. "tenant_scoped: true" means cross-tenant access is always denied.
+resources:
+  project:
+    read:   { roles: [admin, member, viewer], tenant_scoped: true }
+    list:   { roles: [admin, member, viewer], tenant_scoped: true }
+    create: { roles: [admin, member],         tenant_scoped: true }
+  document:
+    read:   { roles: [admin, member, viewer], tenant_scoped: true }
+    delete: { roles: [admin, member],         tenant_scoped: true }
+    read_nested: { roles: [admin, member, viewer], tenant_scoped: true }
+    bulk:   { roles: [admin, member, viewer], tenant_scoped: true }
+  invoice:
+    read:   { roles: [admin, member, viewer], tenant_scoped: true }
+    update: { roles: [admin, member],         tenant_scoped: true }
+    delete: { roles: [admin, member],         tenant_scoped: true }

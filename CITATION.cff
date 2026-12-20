@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "tenantprobe: cross-tenant authorization testing for REST APIs"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Rai
+    given-names: Damini
+license: MIT

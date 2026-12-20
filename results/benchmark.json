@@ -1,0 +1,574 @@
+{
+  "cases_per_variant": 114,
+  "n_seeded_faults": 12,
+  "n_variants": 13,
+  "operations": 10,
+  "per_variant": [
+    {
+      "affected_ops": [],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "secure"
+    },
+    {
+      "affected_ops": [],
+      "detected": false,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk"
+      ],
+      "findings": 6,
+      "variant": "secure"
+    },
+    {
+      "affected_ops": [],
+      "detected": false,
+      "detector": "tenantprobe",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "secure"
+    },
+    {
+      "affected_ops": [
+        "projects.read"
+      ],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "V01_project_read_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "projects.read"
+      ],
+      "detected": true,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk",
+        "projects.read"
+      ],
+      "findings": 12,
+      "variant": "V01_project_read_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "projects.read"
+      ],
+      "detected": true,
+      "detector": "tenantprobe",
+      "finding_ops": [
+        "projects.read"
+      ],
+      "findings": 6,
+      "variant": "V01_project_read_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "documents.read"
+      ],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "V02_document_read_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "documents.read"
+      ],
+      "detected": true,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk",
+        "documents.read"
+      ],
+      "findings": 12,
+      "variant": "V02_document_read_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "documents.read"
+      ],
+      "detected": true,
+      "detector": "tenantprobe",
+      "finding_ops": [
+        "documents.read"
+      ],
+      "findings": 6,
+      "variant": "V02_document_read_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "invoices.update"
+      ],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "V03_invoice_update_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "invoices.update"
+      ],
+      "detected": true,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk",
+        "invoices.update"
+      ],
+      "findings": 10,
+      "variant": "V03_invoice_update_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "invoices.update"
+      ],
+      "detected": true,
+      "detector": "tenantprobe",
+      "finding_ops": [
+        "invoices.update"
+      ],
+      "findings": 4,
+      "variant": "V03_invoice_update_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "documents.delete"
+      ],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "V04_document_delete_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "documents.delete"
+      ],
+      "detected": true,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk",
+        "documents.delete"
+      ],
+      "findings": 10,
+      "variant": "V04_document_delete_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "documents.delete"
+      ],
+      "detected": true,
+      "detector": "tenantprobe",
+      "finding_ops": [
+        "documents.delete"
+      ],
+      "findings": 4,
+      "variant": "V04_document_delete_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "projects.list"
+      ],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "V05_project_list_leak"
+    },
+    {
+      "affected_ops": [
+        "projects.list"
+      ],
+      "detected": false,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk"
+      ],
+      "findings": 6,
+      "variant": "V05_project_list_leak"
+    },
+    {
+      "affected_ops": [
+        "projects.list"
+      ],
+      "detected": true,
+      "detector": "tenantprobe",
+      "finding_ops": [
+        "projects.list"
+      ],
+      "findings": 6,
+      "variant": "V05_project_list_leak"
+    },
+    {
+      "affected_ops": [
+        "projects.create"
+      ],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "V06_project_create_body_tenant"
+    },
+    {
+      "affected_ops": [
+        "projects.create"
+      ],
+      "detected": false,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk"
+      ],
+      "findings": 6,
+      "variant": "V06_project_create_body_tenant"
+    },
+    {
+      "affected_ops": [
+        "projects.create"
+      ],
+      "detected": true,
+      "detector": "tenantprobe",
+      "finding_ops": [
+        "projects.create"
+      ],
+      "findings": 4,
+      "variant": "V06_project_create_body_tenant"
+    },
+    {
+      "affected_ops": [
+        "documents.read_nested"
+      ],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "V07_nested_route_mismatch"
+    },
+    {
+      "affected_ops": [
+        "documents.read_nested"
+      ],
+      "detected": true,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk",
+        "documents.read_nested"
+      ],
+      "findings": 12,
+      "variant": "V07_nested_route_mismatch"
+    },
+    {
+      "affected_ops": [
+        "documents.read_nested"
+      ],
+      "detected": true,
+      "detector": "tenantprobe",
+      "finding_ops": [
+        "documents.read_nested"
+      ],
+      "findings": 6,
+      "variant": "V07_nested_route_mismatch"
+    },
+    {
+      "affected_ops": [
+        "invoices.update"
+      ],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "V08_viewer_can_write"
+    },
+    {
+      "affected_ops": [
+        "invoices.update"
+      ],
+      "detected": true,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk",
+        "invoices.update"
+      ],
+      "findings": 8,
+      "variant": "V08_viewer_can_write"
+    },
+    {
+      "affected_ops": [
+        "invoices.update"
+      ],
+      "detected": true,
+      "detector": "tenantprobe",
+      "finding_ops": [
+        "invoices.update"
+      ],
+      "findings": 2,
+      "variant": "V08_viewer_can_write"
+    },
+    {
+      "affected_ops": [
+        "invoices.update"
+      ],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "V09_write_then_deny"
+    },
+    {
+      "affected_ops": [
+        "invoices.update"
+      ],
+      "detected": false,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk"
+      ],
+      "findings": 6,
+      "variant": "V09_write_then_deny"
+    },
+    {
+      "affected_ops": [
+        "invoices.update"
+      ],
+      "detected": true,
+      "detector": "tenantprobe",
+      "finding_ops": [
+        "invoices.update"
+      ],
+      "findings": 4,
+      "variant": "V09_write_then_deny"
+    },
+    {
+      "affected_ops": [
+        "documents.bulk"
+      ],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "V10_bulk_cross_tenant"
+    },
+    {
+      "affected_ops": [
+        "documents.bulk"
+      ],
+      "detected": true,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk"
+      ],
+      "findings": 6,
+      "variant": "V10_bulk_cross_tenant"
+    },
+    {
+      "affected_ops": [
+        "documents.bulk"
+      ],
+      "detected": true,
+      "detector": "tenantprobe",
+      "finding_ops": [
+        "documents.bulk"
+      ],
+      "findings": 6,
+      "variant": "V10_bulk_cross_tenant"
+    },
+    {
+      "affected_ops": [
+        "invoices.read"
+      ],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "V11_invoice_read_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "invoices.read"
+      ],
+      "detected": true,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk",
+        "invoices.read"
+      ],
+      "findings": 12,
+      "variant": "V11_invoice_read_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "invoices.read"
+      ],
+      "detected": true,
+      "detector": "tenantprobe",
+      "finding_ops": [
+        "invoices.read"
+      ],
+      "findings": 6,
+      "variant": "V11_invoice_read_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "invoices.delete"
+      ],
+      "detected": false,
+      "detector": "ordinary",
+      "finding_ops": [],
+      "findings": 0,
+      "variant": "V12_invoice_delete_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "invoices.delete"
+      ],
+      "detected": true,
+      "detector": "status_only",
+      "finding_ops": [
+        "documents.bulk",
+        "invoices.delete"
+      ],
+      "findings": 10,
+      "variant": "V12_invoice_delete_no_tenant"
+    },
+    {
+      "affected_ops": [
+        "invoices.delete"
+      ],
+      "detected": true,
+      "detector": "tenantprobe",
+      "finding_ops": [
+        "invoices.delete"
+      ],
+      "findings": 4,
+      "variant": "V12_invoice_delete_no_tenant"
+    }
+  ],
+  "reproducibility": [
+    {
+      "identical": true,
+      "run1": "cad442f32049b27c",
+      "run2": "cad442f32049b27c",
+      "variant": "secure"
+    },
+    {
+      "identical": true,
+      "run1": "7e9863354dca412c",
+      "run2": "7e9863354dca412c",
+      "variant": "V01_project_read_no_tenant"
+    },
+    {
+      "identical": true,
+      "run1": "f5d50c2153bd772b",
+      "run2": "f5d50c2153bd772b",
+      "variant": "V02_document_read_no_tenant"
+    },
+    {
+      "identical": true,
+      "run1": "860de1e1c9767d9c",
+      "run2": "860de1e1c9767d9c",
+      "variant": "V03_invoice_update_no_tenant"
+    },
+    {
+      "identical": true,
+      "run1": "c46c8bbd7bf35567",
+      "run2": "c46c8bbd7bf35567",
+      "variant": "V04_document_delete_no_tenant"
+    },
+    {
+      "identical": true,
+      "run1": "c0e4c5b6fe83d22e",
+      "run2": "c0e4c5b6fe83d22e",
+      "variant": "V05_project_list_leak"
+    },
+    {
+      "identical": true,
+      "run1": "22ba3b558a2a6d56",
+      "run2": "22ba3b558a2a6d56",
+      "variant": "V06_project_create_body_tenant"
+    },
+    {
+      "identical": true,
+      "run1": "f1d6b08c9e929c5d",
+      "run2": "f1d6b08c9e929c5d",
+      "variant": "V07_nested_route_mismatch"
+    },
+    {
+      "identical": true,
+      "run1": "bfc814ab409a64d9",
+      "run2": "bfc814ab409a64d9",
+      "variant": "V08_viewer_can_write"
+    },
+    {
+      "identical": true,
+      "run1": "8cb0b33e89f7303d",
+      "run2": "8cb0b33e89f7303d",
+      "variant": "V09_write_then_deny"
+    },
+    {
+      "identical": true,
+      "run1": "828c4b0f9bc898e7",
+      "run2": "828c4b0f9bc898e7",
+      "variant": "V10_bulk_cross_tenant"
+    },
+    {
+      "identical": true,
+      "run1": "107e328ba65bba9f",
+      "run2": "107e328ba65bba9f",
+      "variant": "V11_invoice_read_no_tenant"
+    },
+    {
+      "identical": true,
+      "run1": "dcd095b0d696359c",
+      "run2": "dcd095b0d696359c",
+      "variant": "V12_invoice_delete_no_tenant"
+    }
+  ],
+  "scores": {
+    "ordinary": {
+      "detected": 0,
+      "detector": "ordinary",
+      "false_positives_secure": 0,
+      "findings": 0,
+      "precision": null,
+      "recall": 0.0,
+      "requests": 780,
+      "seconds": 8.134525792003842,
+      "secure_cases": 60,
+      "secure_cases_flagged": 0,
+      "seeded": 12,
+      "true_findings": 0
+    },
+    "status_only": {
+      "detected": 9,
+      "detector": "status_only",
+      "false_positives_secure": 6,
+      "findings": 116,
+      "precision": 0.3793103448275862,
+      "recall": 0.75,
+      "requests": 1482,
+      "seconds": 15.253655874999822,
+      "secure_cases": 114,
+      "secure_cases_flagged": 6,
+      "seeded": 12,
+      "true_findings": 44
+    },
+    "tenantprobe": {
+      "detected": 12,
+      "detector": "tenantprobe",
+      "false_positives_secure": 0,
+      "findings": 58,
+      "precision": 1.0,
+      "recall": 1.0,
+      "requests": 1482,
+      "seconds": 15.645884583987936,
+      "secure_cases": 114,
+      "secure_cases_flagged": 0,
+      "seeded": 12,
+      "true_findings": 58
+    }
+  }
+}
